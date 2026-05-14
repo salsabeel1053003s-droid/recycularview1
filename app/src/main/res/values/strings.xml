@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Semester2</string>
+
+    <!-- تطبيقات من 1 إلى 10 -->
+    <string name="app_1_name">Block Blast!</string>
+    <string name="app_1_cat">Puzzle • Block • Casual</string>
+    <string name="app_1_size">161 MB</string>
+
+    <string name="app_2_name">Vita Mahjong</string>
+    <string name="app_2_cat">Board • Puzzle</string>
+    <string name="app_2_size">142 MB</string>
+
+    <string name="app_3_name">Jigsolitaire</string>
+    <string name="app_3_cat">Puzzle • Logic</string>
+    <string name="app_3_size">71 MB</string>
+
+    <string name="app_4_name">Tile Explorer</string>
+    <string name="app_4_cat">Puzzle • Match 3</string>
+    <string name="app_4_size">80 MB</string>
+
+    <string name="app_5_name">Water Match™</string>
+    <string name="app_5_cat">Casual • Sorting</string>
+    <string name="app_5_size">174 MB</string>
+
+    <string name="app_6_name">Roblox</string>
+    <string name="app_6_cat">Adventure • Simulation</string>
+    <string name="app_6_size">210 MB</string>
+
+    <string name="app_7_name">Happy Color®</string>
+    <string name="app_7_cat">Board • Coloring</string>
+    <string name="app_7_size">95 MB</string>
+
+    <string name="app_8_name">Subway Surfers</string>
+    <string name="app_8_cat">Action • Arcade</string>
+    <string name="app_8_size">185 MB</string>
+
+    <string name="app_9_name">Candy Crush</string>
+    <string name="app_9_cat">Casual • Puzzle</string>
+    <string name="app_9_size">220 MB</string>
+
+    <string name="app_10_name">Ludo King</string>
+    <string name="app_10_cat">Board • Strategy</string>
+    <string name="app_10_size">55 MB</string>
+</resources>
